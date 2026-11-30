@@ -1,0 +1,39 @@
+# Node / Frontend
+**/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+.npm
+.vite
+
+# Python / Backend
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Uploads and temporary files
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
