@@ -34,7 +34,7 @@ Instead of complex intermediate stages (such as separate allocation queues, seco
 ## 3. Project Structure
 
 ```
-ReThread/
+ReWeave/
 ├── run_backend.bat                 # 1-Click Windows Backend Launcher
 ├── run_frontend.bat                # 1-Click Windows Frontend Launcher
 ├── backend/
@@ -176,12 +176,6 @@ For evaluation and demonstration, the platform includes pre-seeded demo accounts
 
 ## 8. Installation & Quick Start Guide
 
-### Note on Windows Workspace Location
-On Windows machines with OneDrive backup enabled, navigate directly to:
-```powershell
-cd "C:\Users\ammus\OneDrive\Desktop\ReThread"
-```
-
 ### Option A: 1-Click Launchers (Easiest)
 In File Explorer, simply double-click:
 1. `run_backend.bat` (starts Flask API and seeds demo data)
@@ -193,7 +187,7 @@ In File Explorer, simply double-click:
 
 **Terminal 1 — Backend (Flask API):**
 ```powershell
-cd "C:\Users\ammus\OneDrive\Desktop\ReThread\backend"
+cd backend
 python seed_data.py
 python app.py
 ```
@@ -201,7 +195,7 @@ python app.py
 
 **Terminal 2 — Frontend (React + Vite):**
 ```powershell
-cd "C:\Users\ammus\OneDrive\Desktop\ReThread\frontend"
+cd frontend
 npm.cmd run dev
 ```
 *Open `http://localhost:5173` in your browser.*
@@ -248,7 +242,7 @@ npm.cmd run dev
 
 To verify the streamlined workflow programmatically, run the automated test suite:
 ```powershell
-cd "C:\Users\ammus\OneDrive\Desktop\ReThread\backend"
+cd backend
 python -m unittest test_workflow.py
 ```
 
